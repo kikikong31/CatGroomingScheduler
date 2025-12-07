@@ -15,9 +15,9 @@ return new class extends Migration
 		$table->id();
         $table->foreignId('user_id')->constrained()->onDelete('cascade');
         $table->string('name');
-        $table->string('type'); // 品种
-        $table->integer('age'); // 年龄
-        $table->string('image')->nullable(); // 图片
+        $table->string('type'); 
+        $table->integer('age'); 
+        $table->string('image')->nullable(); 
         $table->text('notes')->nullable();
         $table->timestamps();
         });
